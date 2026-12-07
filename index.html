@@ -90,4 +90,127 @@ h2.t{margin:0 0 40px;font-weight:500;font-size:clamp(34px,5.4vw,80px);line-heigh
 .nums div{padding:24px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:16px}
 .nums strong{font-weight:600;font-size:clamp(44px,6vw,88px);letter-spacing:-.06em;line-height:1}
 .nums span{color:var(--mut);max-width:16em;text-align:right}
-@media(min-width:901px){.nums{grid-template-columns:repeat(3,1fr);border-top:0}.nums div{d
+@media(min-width:901px){.nums{grid-template-columns:repeat(3,1fr);border-top:0}.nums div{display:block;border:0;border-top:1px solid var(--line);padding-right:24px}.nums span{display:block;text-align:left;margin-top:12px}}
+.br{display:flex;flex-wrap:wrap;gap:8px}.br span{border:1px solid var(--line);padding:9px 14px;font-size:13px;border-radius:999px;color:var(--mut)}
+.ct{display:grid;gap:40px}@media(min-width:901px){.ct{grid-template-columns:1fr 1fr;gap:64px}}
+.big{display:block;font-weight:500;font-size:clamp(34px,5.4vw,72px);letter-spacing:-.055em;line-height:1.1}
+dl{margin:0;display:grid;grid-template-columns:100px 1fr;gap:14px 24px;font-size:14px;align-content:start}
+dt{color:var(--mut)}dd{margin:0}dd a{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:36px;font-size:12px;color:var(--mut);position:relative}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(prefers-reduced-motion:reduce){.det{animation:none}}
+</style>
+</head>
+<body>
+<div class="gfx grain" aria-hidden="true"></div>
+<header class="nav pad"><a class="logo" href="#hero" aria-label="PRO+ — на главную">pro+</a>
+<nav><a href="#services">Услуги</a><a href="#about">О нас</a><a href="#brands">Марки</a><a href="#contacts">Контакты</a></nav>
+<a class="pill" href="tel:+73422495500">Записаться</a></header>
+
+<main>
+<section id="hero" class="scrolly" aria-label="PRO+ автосервис">
+<div class="stage">
+<svg class="wheel" id="wheel" viewBox="0 0 600 600" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.2">
+<circle cx="300" cy="300" r="296" stroke-opacity=".5"/><circle cx="300" cy="300" r="282" stroke-opacity=".25"/><circle cx="300" cy="300" r="282" stroke-width="14" stroke-opacity=".07" stroke-dasharray="3 9"/>
+<circle cx="300" cy="300" r="230"/><circle cx="300" cy="300" r="214" stroke-opacity=".5"/><circle cx="300" cy="300" r="120" stroke-opacity=".6"/><circle cx="300" cy="300" r="40"/><circle cx="300" cy="300" r="76" stroke-dasharray="2 6" stroke-opacity=".6"/>
+<g transform="translate(300 300)"><path id="sp" d="M-26 -78L-36 -208H36L26 -78" stroke-opacity=".8"/><use href="#sp" transform="rotate(72)"/><use href="#sp" transform="rotate(144)"/><use href="#sp" transform="rotate(216)"/><use href="#sp" transform="rotate(288)"/>
+<circle cy="-58" r="9"/><circle cy="-58" r="9" transform="rotate(72)"/><circle cy="-58" r="9" transform="rotate(144)"/><circle cy="-58" r="9" transform="rotate(216)"/><circle cy="-58" r="9" transform="rotate(288)"/></g></g></svg>
+
+<div class="layer pad" data-s="0" data-e=".2"><div data-cascade><p class="kick">Автосервис и автозапчасти · Пермь</p><h1>Автосервис <span class="serif">и автозапчасти</span> в Перми.</h1></div></div>
+<div class="layer pad" data-s=".2" data-e=".4"><div data-cascade><p class="kick">01 — Диагностика</p><h2>Сначала <span class="serif">разберёмся</span>, что не так.</h2><p class="sub">Компьютерная диагностика — <b>1 000 ₽</b>. Подвеску и ходовую смотрим на подъёмнике.</p></div></div>
+<div class="layer pad" data-s=".4" data-e=".6"><div data-cascade><p class="kick">02 — Масла и жидкости</p><h2>Масло, фильтр, <span class="serif">жидкость АКПП.</span></h2><p class="sub">Замена масла и фильтра двигателя — <b>1 200 ₽</b>. Аппаратная замена жидкости АКПП — <b>4 000 ₽</b>.</p></div></div>
+<div class="layer pad" data-s=".6" data-e=".8"><div data-cascade><p class="kick">03 — Ходовая и выхлоп</p><h2>Развал-схождение, <span class="serif">глушители.</span></h2><p class="sub">Развал-схождение — <b>2 800 ₽</b>. Ремонт глушителей — <b>2 500 ₽</b>.</p></div></div>
+<div class="layer pad" data-s=".8" data-e="1.01"><div data-cascade><p class="kick">04 — Запчасти</p><h2>Подбор по <span class="serif">VIN.</span></h2><p class="sub">Оперативная доставка необходимых запчастей. Будни 9:00–19:00, ул. Ижевская, 21.</p></div>
+<div class="cta"><a class="pill f" href="tel:+73422495500">Записаться</a><span class="or">или звоните <a href="tel:+73422495500">(342) 249-55-00</a></span></div></div>
+
+<div class="hud pad"><div><span id="cnt">01 / 05</span><div class="dots" id="dots"></div></div><div class="rg"><span class="hint" id="hint">Листайте ↓</span><a class="skip" href="#services">Пропустить ↓</a></div></div>
+</div></section>
+
+<section class="s pad" id="services">
+<div class="eb"><span><em>+</em>Забота о деталях</span><b style="font-weight:400;color:#fff">02 / Услуги</b></div>
+<h2 class="t" data-cascade>Услуги <span class="serif">и цены.</span></h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="cat"><div class="list" id="list"></div><div id="det"></div></div>
+<p class="note">Цены по данным Яндекс Карт. Итоговую стоимость уточняйте по телефону (342) 249-55-00.</p>
+</section>
+
+<section class="s pad" id="about">
+<div class="eb"><span><em>+</em>О нас</span><b style="font-weight:400;color:#fff">03 / Сервис</b></div>
+<h2 class="t" data-cascade>Автосервис и запчасти <span class="serif">в одном месте.</span></h2>
+<div class="nums"><div><strong>1 000 ₽</strong><span>компьютерная диагностика: считывание и расшифровка кодов ошибок</span></div><div><strong>VIN</strong><span>подбор запчастей по VIN и оперативная доставка нужных деталей</span></div><div><strong>9–19</strong><span>работаем в будни, суббота и воскресенье — выходной</span></div></div>
+</section>
+
+<section class="s pad" id="brands">
+<div class="eb"><span><em>+</em>Каталог запчастей</span><b style="font-weight:400;color:#fff">04 / Марки</b></div>
+<h2 class="t" data-cascade>Иномарки <span class="serif">и не только.</span></h2>
+<div class="br"><span>Acura</span><span>Audi</span><span>BMW</span><span>Buick</span><span>Cadillac</span><span>Chevrolet</span><span>Chrysler</span><span>Citroën</span><span>Daewoo</span><span>Dodge</span><span>Fiat</span><span>Ford</span><span>GAZ</span><span>Geely</span><span>Honda</span><span>Hyundai</span><span>Infiniti</span><span>Isuzu</span><span>Jaguar</span><span>Jeep</span><span>Kia</span><span>Lada</span><span>Land Rover</span><span>Lexus</span><span>Mazda</span><span>Mercedes-Benz</span><span>Mini</span><span>Mitsubishi</span><span>Nissan</span><span>Opel</span><span>Peugeot</span><span>Porsche</span><span>Renault</span><span>Saab</span><span>Seat</span><span>Skoda</span><span>Smart</span><span>SsangYong</span><span>Subaru</span><span>Suzuki</span><span>Tesla</span><span>Toyota</span><span>UAZ</span><span>Volvo</span><span>VW</span></div>
+</section>
+
+<section class="s pad" id="contacts">
+<div class="eb"><span><em>+</em>Контакты</span><b style="font-weight:400;color:#fff">05 / Запись</b></div>
+<div class="ct"><div><h2 class="t" data-cascade>Звоните <span class="serif">или приезжайте.</span></h2>
+<a class="big" href="tel:+73422495500">(342) 249-55-00</a><a class="big" href="tel:+73422495380" style="color:var(--mut)">(342) 249-53-80</a></div>
+<dl><dt>Адрес</dt><dd>г. Пермь, ул. Ижевская, 21</dd><dt>Режим</dt><dd>Будни 9:00–19:00<br>Суббота и воскресенье — выходной</dd><dt>Почта</dt><dd><a href="mailto:proplus59@mail.ru">proplus59@mail.ru</a></dd><dt>Карта</dt><dd><a href="https://yandex.ru/map-widget/v1/?z=12&amp;ol=biz&amp;oid=1257483674" target="_blank" rel="noopener">Яндекс Карты ↗</a></dd></dl></div>
+</section>
+</main>
+<footer class="pad"><div class="w"><span>© PRO+ Автосервис и Автозапчасти, Пермь</span><span>Прототип</span></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+(function(){
+var mq=window.matchMedia('(prefers-reduced-motion: reduce)'),root=document.documentElement,lenis=null,raf=0;
+/* word cascade split */
+function split(el){var i=0;(function walk(n){Array.prototype.slice.call(n.childNodes).forEach(function(c){
+ if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(w){if(!w)return;if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(' '));return}
+  var s=document.createElement('span');s.className='cascade-word reveal-ease';s.style.transitionDelay=Math.min(i++*55,800)+'ms';s.textContent=w;f.appendChild(s)});c.parentNode.replaceChild(f,c)}
+ else if(c.nodeType===1&&!c.classList.contains('cascade-word')){walk(c)}})})(el)}
+document.querySelectorAll('[data-cascade]').forEach(split);
+/* hero: scenes change with scroll (short scroll distance) */
+var hero=document.getElementById('hero'),L=[].slice.call(document.querySelectorAll('.layer')),wh=document.getElementById('wheel'),cnt=document.getElementById('cnt'),dots=document.getElementById('dots'),hint=document.getElementById('hint'),cur=-1;
+dots.innerHTML=L.map(function(l,i){return'<button aria-label="Сцена '+(i+1)+'" data-i="'+i+'"></button>'}).join('');
+var DB=[].slice.call(dots.children);
+function dist(){return hero.offsetHeight*.5}
+function prog(){return Math.min(1,Math.max(0,window.scrollY/dist()))}
+function show(i){cur=i;L.forEach(function(l,k){l.classList.toggle('is-in',k===i);l.querySelectorAll('[data-cascade]').forEach(function(d){d.classList.toggle('is-in',k===i)})});cnt.textContent='0'+(i+1)+' / 0'+L.length;DB.forEach(function(d,k){d.setAttribute('aria-current',k===i)})}
+function tick(){if(root.classList.contains('rm'))return;var p=prog(),i=Math.min(L.length-1,Math.floor(p*L.length));if(i!==cur)show(i);hero.style.setProperty('--ty',(window.scrollY*.7)+'px');hint.style.opacity=p>.03?0:1}
+dots.onclick=function(e){var b=e.target.closest('button');if(!b)return;var y=hero.getBoundingClientRect().top+window.scrollY+(+b.dataset.i+.5)/L.length*dist();if(lenis)lenis.scrollTo(y,{immediate:false});else window.scrollTo({top:y,behavior:mq.matches?'auto':'smooth'})};
+window.addEventListener('scroll',tick,{passive:true});window.addEventListener('resize',tick);
+var ang=0,idle=0,last=0,vis=true;
+new IntersectionObserver(function(es){vis=es[0].isIntersecting},{threshold:0}).observe(hero);
+(function spin(t){var dt=Math.min(.05,(t-last)/1000||0);last=t;
+ if(vis&&!mq.matches){idle+=dt*14;var y=window.scrollY,p=Math.min(1,y/dist()),tg=y*1.1+idle;ang+=(tg-ang)*.09;
+  wh.style.transform='rotate('+ang.toFixed(2)+'deg) scale('+(0.9+p*0.45).toFixed(3)+')'}
+ requestAnimationFrame(spin)})(0);
+/* static hero when reduced motion */
+function setRM(){
+ root.classList.toggle('rm',mq.matches);
+ if(mq.matches){L.forEach(function(l){l.classList.add('is-in');l.querySelectorAll('[data-cascade]').forEach(function(d){d.classList.add('is-in')})});stopLenis()}
+ else{cur=-1;startLenis();tick()}}
+/* smooth scroll */
+function startLenis(){if(lenis||typeof Lenis==='undefined')return;lenis=new Lenis();(function loop(t){lenis.raf(t);raf=requestAnimationFrame(loop)})(0)}
+function stopLenis(){if(!lenis)return;cancelAnimationFrame(raf);lenis.destroy();lenis=null}
+/* anchors */
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();if(lenis)lenis.scrollTo(t,{offset:-10});else t.scrollIntoView({behavior:mq.matches?'auto':'smooth'})})});
+/* reveal other headings on enter */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{threshold:.3});
+document.querySelectorAll('.t[data-cascade]').forEach(function(d){if(mq.matches)d.classList.add('is-in');else io.observe(d)});
+mq.addEventListener('change',setRM);setRM();tick();
+/* catalog */
+var C=[["Диагностика",[["Компьютерная диагностика","Считывание и расшифровка кодов ошибок по всем системам, к которым есть доступ.","1\u00a0000\u00a0₽","за услугу"],["Диагностика подвески и ходовой части","Проверка и визуальный осмотр на подъёмнике на предмет повреждений, подтеканий, люфтов и посторонних звуков.","1\u00a0400\u00a0₽","за услугу"]]],
+["Масла и жидкости",[["Замена масла и фильтра двигателя","Без снятия и установки защиты или пыльника моторного отсека.","1\u00a0200\u00a0₽","за услугу"],["Аппаратная замена жидкости АКПП","Полная замена масла в АКПП на спецоборудовании без снятия поддона.","4\u00a0000\u00a0₽","за услугу"]]],
+["Топливная система",[["Промывка топливной системы","Промывка на работающем двигателе специальной жидкостью.","2\u00a0500\u00a0₽","за услугу"],["Чистка форсунок","Проверка на стенде, ультразвуковая чистка форсунки.","500\u00a0₽","за 1 форсунку"]]],
+["Ходовая и выхлоп",[["Развал-схождение","Проверка и регулировка передней оси.","2\u00a0800\u00a0₽","за услугу"],["Ремонт глушителей","Замена фланца, гофры, сварочные работы.","2\u00a0500\u00a0₽","за услугу"],["Слесарные работы","Ремонт рассчитывается по нормам времени производителя автомобиля (справочная система Autotech).","2\u00a0000\u00a0₽","за 1 час"]]],
+["Кузов",[["Покраска кузовных элементов","Локальная покраска — от 9\u00a0000\u00a0₽.","8\u00a0000\u00a0₽","за услугу"],["Полировка кузова","Полировка одного элемента площадью не более 0,5 кв. м.","2\u00a0000\u00a0₽","за услугу"]]],
+["Запчасти",[["Автозапчасти в наличии","Подбор запчастей по VIN. Оперативная доставка необходимых запчастей.","по запросу","цену уточняйте"]]]];
+var ci=0,si=0,T=document.getElementById('tabs'),Li=document.getElementById('list'),D=document.getElementById('det');
+function z(n){return(n<10?'0':'')+n}
+function draw(){T.innerHTML=C.map(function(c,i){return'<button role="tab" aria-selected="'+(i==ci)+'" data-c="'+i+'"><small>'+z(i+1)+'</small>'+c[0]+'</button>'}).join('');
+ var s=C[ci][1];Li.innerHTML=s.map(function(x,i){return'<button aria-current="'+(i==si)+'" data-s="'+i+'"><small>'+z(i+1)+'</small>'+x[0]+'</button>'}).join('');
+ var x=s[si];D.innerHTML='<div class="det"><div class="k"><span>'+C[ci][0]+'</span><span>'+z(si+1)+' — '+z(s.length)+'</span></div><h3>'+x[0]+'</h3><p>'+x[1]+'</p><div class="pr"><span>'+x[2]+'</span><small>'+x[3]+'</small></div></div>'}
+T.onclick=function(e){var b=e.target.closest('button');if(b){ci=+b.dataset.c;si=0;draw()}};
+Li.onclick=function(e){var b=e.target.closest('button');if(b){si=+b.dataset.s;draw()}};
+draw();
+})();
+</script>
+</body>
+</html>
